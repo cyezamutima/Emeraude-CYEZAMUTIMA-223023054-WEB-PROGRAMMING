@@ -1,0 +1,232 @@
+========================================
+LUXURY HOTEL RESTAURANT WEBSITE
+SETUP INSTRUCTIONS
+========================================
+
+IMPORTANT: Please follow these steps carefully to set up the website properly.
+
+========================================
+STEP 1: DATABASE SETUP
+========================================
+
+1. Open phpMyAdmin:
+   - URL: http://localhost/phpmyadmin
+   - Username: root
+   - Password: (leave blank)
+
+2. Import the database:
+   a) Click on "Databases" tab
+   b) Create new database named: hotel_restaurant
+   c) Select the database
+   d) Click "Import" tab
+   e) Choose file: database/database.sql
+   f) Click "Go" to import
+
+3. Verify tables are created:
+   - users (for login)
+   - orders (for food orders)
+   - messages (for contact form)
+
+========================================
+STEP 2: FOLDER STRUCTURE VERIFICATION
+========================================
+
+Check that these folders/files exist:
+✓ css/style.css
+✓ js/script.js
+✓ includes/db_config.php
+✓ database/database.sql
+✓ images/ (for image uploads)
+
+Main PHP files:
+✓ index.php (Home)
+✓ about.php (About Us)
+✓ menu.php (Menu)
+✓ order.php (Order Form)
+✓ gallery.php (Gallery)
+✓ contact.php (Contact Us)
+✓ login.php (Login)
+✓ dashboard.php (Dashboard)
+✓ logout.php (Logout)
+
+========================================
+STEP 3: ACCESS THE WEBSITE
+========================================
+
+1. Open your browser
+2. Navigate to: http://localhost/INDIVIDUAL%20WEB%20PROGRAMMING%20PROJECT/PROJECT%20THREE/
+
+3. You should see the home page with:
+   - Navigation menu
+   - Featured items
+   - Call-to-action buttons
+
+========================================
+STEP 4: TEST THE FEATURES
+========================================
+
+Test the Menu Page:
+1. Click "Menu" in navigation
+2. Verify all sections display correctly
+3. Check HTML tables format
+
+Test the Gallery Page:
+1. Click "Gallery" in navigation
+2. Hover over gallery items
+3. Click an image to go to Order page
+
+Test the Order Form:
+1. Go to Order page
+2. Fill out form with sample data
+3. Submit order
+4. Check for success message
+5. Verify data in database (phpmyadmin)
+
+Test the Contact Form:
+1. Go to Contact Us page
+2. Fill out message form
+3. Submit message
+4. Verify message saved in database
+
+Test Login System:
+1. Go to Login page
+2. Use demo credentials:
+   - Email: demo@hotel.com
+   - Password: password123
+3. You should be redirected to Dashboard
+4. Dashboard shows your orders
+5. Click Logout to end session
+
+========================================
+STEP 5: DATABASE VERIFICATION
+========================================
+
+Check the created tables in phpMyAdmin:
+
+Users Table:
+- Should have 1 demo user (demo@hotel.com)
+- Password: password123
+
+Orders Table:
+- Will populate when customers place orders
+- Tracks: Full name, email, phone, menu item, address, date, status
+
+Messages Table:
+- Will populate when customers use contact form
+- Tracks: Full name, email, phone, location, message
+
+========================================
+IMPORTANT NOTES
+========================================
+
+1. Database Configuration:
+   - File: includes/db_config.php
+   - Server: localhost
+   - Username: root
+   - Password: (empty)
+   - Database: hotel_restaurant
+   - Change these if your WAMP settings are different
+
+2. Session Management:
+   - Sessions are used for login/logout
+   - User data is stored in $_SESSION
+   - Logout clears session and redirects to home
+
+3. Form Validation:
+   - JavaScript validates on client side
+   - PHP validates on server side
+   - All data is sanitized before database insertion
+
+4. Menu Items:
+   - Can add more items by editing menu.php
+   - Can add more categories as needed
+   - Prices are displayed in the menu selection
+
+5. Gallery:
+   - Currently uses SVG graphics (no external images needed)
+   - Can replace with actual food images
+   - Images are links to order page
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Issue: "Connection failed: Connection refused"
+Solution: Check if MySQL is running in WAMP Control Panel
+
+Issue: "Database not found"
+Solution: Make sure you imported database.sql correctly
+
+Issue: "Tables don't exist"
+Solution: Run the SQL file again to create tables
+
+Issue: "Can't login"
+Solution: 
+- Clear browser cookies/cache
+- Make sure database has user record
+- Check browser console for JavaScript errors
+
+Issue: "Form not submitting"
+Solution:
+- Check JavaScript console for validation errors
+- Ensure all required fields are filled
+- Check database connection in includes/db_config.php
+
+Issue: "Blank page or error"
+Solution:
+- Check browser console (F12) for errors
+- Check PHP error logs in WAMP
+- Verify all files are in correct locations
+
+========================================
+FEATURES CHECKLIST
+========================================
+
+Completed Features:
+✓ 6+ Pages (Home, About, Menu, Order, Gallery, Contact, Login, Dashboard)
+✓ Responsive Design (Mobile, Tablet, Desktop)
+✓ HTML Tables for Menu
+✓ CSS Classes & Divisions
+✓ JavaScript Validation
+✓ PHP Backend
+✓ MySQL Database
+✓ Order Form with Database Storage
+✓ Contact Form with Database Storage
+✓ User Login/Logout
+✓ Dashboard to View Orders
+✓ Gallery with Order Links
+✓ Attractive UI Design
+✓ Gradient Backgrounds
+✓ Smooth Animations
+✓ Form Validation (Client & Server)
+
+========================================
+DEMO CREDENTIALS
+========================================
+
+To test login functionality:
+
+Email: demo@hotel.com
+Password: password123
+
+After login, you can:
+- View your orders in dashboard
+- Place new orders
+- Logout when done
+
+========================================
+NEXT STEPS
+========================================
+
+1. Import database (if not done yet)
+2. Test all pages and forms
+3. Verify database entries
+4. Add real images to gallery (optional)
+5. Deploy to web server when ready
+
+========================================
+
+For questions or issues, refer to README.md
+
+Website Version: 1.0
+Last Updated: April 20, 2026
